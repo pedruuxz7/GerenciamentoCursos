@@ -1,0 +1,6 @@
+*.class
+bin/
+lib/
+.vscode/
+*.iml
+config.properties
